@@ -1,0 +1,12 @@
+[
+  { "productId": 1, "productName": "Veg Rolls", "description": "Good for vegetarians", "Stock": true },
+  { "productId": 2, "productName": "Chicken Manchuria", "description": "Preferred by Non Vegetarians", "Stock": true },
+  { "productId": 3, "productName": "Noodles", "description": "Comes under Snacks", "Stock": false },
+  { "productId": 4, "productName": "Fried Rice", "description": "Popular Chinese food", "Stock": true },
+  { "productId": 5, "productName": "Paneer Tikka", "description": "Grilled vegetarian dish", "Stock": true },
+  { "productId": 6, "productName": "Burger", "description": "Fast food item", "Stock": false },
+  { "productId": 7, "productName": "Pizza", "description": "Cheesy Italian food", "Stock": true },
+  { "productId": 8, "productName": "Sandwich", "description": "Light snack", "Stock": true },
+  { "productId": 9, "productName": "French Fries", "description": "Deep fried snack", "Stock": false },
+  { "productId": 10, "productName": "Ice Cream", "description": "Frozen dessert", "Stock": true }
+]
